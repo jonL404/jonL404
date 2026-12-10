@@ -4,8 +4,6 @@
 
 Sou profissional de Tecnologia da Informação, Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas.
 
-Atualmente, trabalho como **Assistente de TI Pleno**, atuando com suporte técnico e administração de infraestrutura, incluindo servidores, firewall e redes.
-
 Tenho interesse em desenvolvimento de software, principalmente na área **Backend**, e busco transformar conhecimentos técnicos em soluções que resolvam problemas reais e otimizem processos.
 
 ---
